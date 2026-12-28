@@ -6,3 +6,6 @@
 - 操作：拖动平移，滚轮或双指缩放，点按查看城市与国家
 - 开发者模式：底部“开发”
 - 部署：GitHub Pages 取自 `main` 分支根目录；Cloudflare Pages 由 `.github/workflows/cloudflare.yml` 部署（需仓库密钥 `CLOUDFLARE_API_TOKEN`）
+
+## 地图数据
+海岸、湖泊、河流来自 Natural Earth（公有领域）；高程与地表颜色取自 three-globe 示例中的 NASA 地球影像。
